@@ -3,3 +3,4 @@ __pycache__/
 .env
 data/
 *.jsonl
+.claude/settings.local.json
